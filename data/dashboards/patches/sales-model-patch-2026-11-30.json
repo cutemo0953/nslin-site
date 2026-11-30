@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-30",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 2,
+    "unchanged": 2,
+    "failed": 3,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 56,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe inner tube Clik valve site:schwalbe.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "10": {
+      "nodeType": "observed",
+      "rawValue": 9.49,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike-discount.de/en/schwalbe-clik-valve",
+      "sourceTitle": "Schwalbe Clik Valve | H&S Bike-Discount GmbH",
+      "evidenceText": "Multiple retail prices found: €11,99, €3,79, €9,99, €8,99, €33,99 (from bike-discount.de) and €4,50 (from ebike24.com). Median of €3,79, €4,50, €8,99, €9,99, €11,99, €33,99 = €9,49",
+      "extractionRationale": "Six distinct current retail prices extracted from two German retailers selling Schwalbe Clik Valve products. Prices represent actual sale prices (not RRP). Median calculated from sorted list of all prices found.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1859949.html",
+      "sourceTitle": "Bike24 Clik Valve Listings",
+      "evidenceText": "Four distinct Clik Valve product pages found: (1) p1859949.html - 60mm, (2) p1859948.html - 40mm, (3) p1859950.html - 80mm, (4) p11019763.html - 100mm. Source 5 (p1859953.html) is an accessory kit with pump head adapter, excluded from count.",
+      "extractionRationale": "Counted unique product page URLs for core Clik Valve products only. Sources 1-4 represent distinct sizes (40mm, 60mm, 80mm, 100mm). Source 5 is excluded as it is an upgrade kit/accessory with pump head adapter, not a core product listing.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/p1859948.html",
+      "sourceTitle": "",
+      "evidenceText": "None of the three product listings contain stock status information. Sources show only product descriptions without availability indicators.",
+      "extractionRationale": "Stock status cannot be determined from the provided evidence. All three sources (40mm variant, 60mm variant DE, and 60mm variant COM) contain product descriptions or general website content but no explicit mention of stock availability, out-of-stock status, or similar indicators.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 10,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/en/clik-valve",
+      "sourceTitle": "Schwalbe Clik Valve | Schwalbe",
+      "evidenceText": "Numerous butyl tubes with CLIK VALVE are now available: The SCV butyl tubes No. 3, 4, 6, 7, 10, 12, 13, 15, 17, and 19 are equipped with the Schwalbe Clik Valve as standard",
+      "extractionRationale": "Source 1 explicitly lists 10 distinct Schwalbe butyl tube models (numbered 3, 4, 6, 7, 10, 12, 13, 15, 17, and 19) that are equipped with the Clik Valve as standard. These represent the complete range of distinct inner tube models with Clik valve interface.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": 10,
+      "deltaPct": 0,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "fail",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
