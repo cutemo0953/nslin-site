@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-07",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 9,
+    "collected": 1,
+    "unchanged": 4,
+    "failed": 8,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 20,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 36,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve accessories ecosystem pump adapter"
+    },
+    {
+      "nodeId": 37,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "overwrite_blocked",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    }
+  ],
+  "nodes": {
+    "18": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.amazon.com/LEZYNE-Clik-Chuck-Valve-Cores/dp/B0FX5BGG42",
+      "sourceTitle": "",
+      "evidenceText": "LEZYNE ABS Pro Clik Chuck, Wolf Tooth Components Premium Clik Pump Head Adapter, SKS GERMANY CLIK TEC Adapter für Schwalbe Clik Valve, SKS Clik Tec Pump Head for Clik Valve - all listed as compatible accessories",
+      "extractionRationale": "Counted distinct third-party accessory products (pump heads, adapters) explicitly mentioned as compatible with Schwalbe Clik valve: (1) LEZYNE ABS Pro Clik Chuck, (2) Wolf Tooth Premium Clik Pump Head Adapter, (3) SKS CLIK TEC Adapter, (4) SKS Clik Tec Pump Head. Each is a unique product designed for Clik compatibility.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 1,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bikemarkt.mtb-news.de/article/1802487-santa-cruz-bicycles-megatower-cc-l-fox-factory-ochain",
+      "sourceTitle": "Santa Cruz Bicycles Megatower CC L Fox Factory Ochain | Bikemarkt.MTB-News.de",
+      "evidenceText": "Tubeless, Schwalbe Clik Valve",
+      "extractionRationale": "Only Source 5 represents a distinct second-hand product listing (a complete bicycle with Clik Valve mentioned as one of its components). Sources 1-4 are category pages, search results, or shop pages showing multiple products, not individual distinct listings. The Bikemarkt.MTB-News.de article is a unique second-hand bicycle listing URL.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "37": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://bbbcycling.com/en_en/bti-165-corecap-valve-caps",
+      "sourceTitle": "",
+      "evidenceText": "The source page describes CoreCap Valve Cap Set features including Presta valve core compatibility and airflow optimization, but does not list or enumerate replacement/spare part SKUs, valve cores, seals, o-rings, or replacement kits.",
+      "extractionRationale": "No count of distinct replacement/spare part SKUs is provided in the available evidence. The page focuses on product features and compatibility rather than providing a catalog of replacement parts.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "45": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://bikerumor.com/eb18-wheels-hunt-wide-carbon-tt-more-dt-swiss-carbon-alloy-scope-in-color",
+      "sourceTitle": "EB18 wheels: Hunt wide carbon & TT, more DT Swiss carbon & alloy, Scope in color - Bikerumor",
+      "evidenceText": "The provided source discusses Hunt and DT Swiss wheelset designs but contains no mention of Clik valve adoption or any valve standard specifications for 2026 or 2027 product lines.",
+      "extractionRationale": "No evidence of Clik valve adoption found in the source. The article focuses on wheel rim design and tubeless capabilities but does not address valve technology or standardization by any major wheelset brands. Therefore, 0% of major brands have converted to Clik valve as standard.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 0,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993585.html",
+      "sourceTitle": "BBB Cycling CoreCap BTI-165 Valve Core - red | 2 Pieces | BIKE24",
+      "evidenceText": "15 in stock now - In stock – Delivery time to United States 2-7 working days",
+      "extractionRationale": "Product shows \"15 in stock now\" with status \"In stock\", indicating no restock delay is required. Per task instructions, when product is currently available, return 0 (no restock delay).",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
