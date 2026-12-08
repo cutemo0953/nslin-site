@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-08",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 3,
+    "unchanged": 2,
+    "failed": 2,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "10": {
+      "nodeType": "observed",
+      "rawValue": 21.84,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "21,84 € (main product price for 80mm copper variant)",
+      "extractionRationale": "Main product price of 21,84 € found in the page header. Related products show alternative variants: black 60mm at 21,00 €. Since only one primary retail price (21,84 €) is explicitly stated for the main product listing, this is returned as the median value.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 3,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1859949.html",
+      "sourceTitle": "Bike24 - Clik Valve Products",
+      "evidenceText": "Three distinct Clik Valve product listings found: (1) Schwalbe Clik Valve 60mm at p1859949.html, (2) Schwalbe Clik Valve 80mm at p1859950.html, (3) Schwalbe Clik Valve 40mm at p1859948.html. Sources 4-5 are tubes with Clik Valve (accessories), not valve products.",
+      "extractionRationale": "Counted unique product page URLs for actual Clik Valve products (sources 1-3). Excluded sources 4-5 as they are inner tubes/accessories featuring Clik Valve, not Clik valve product listings themselves. Each valve variant (40mm, 60mm, 80mm) has a distinct product page URL.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1960182.html",
+      "sourceTitle": "",
+      "evidenceText": "None of the 5 product listings contain stock status information (out of stock, nicht verfügbar, ausverkauft, etc.). All sources show only product descriptions without availability indicators.",
+      "extractionRationale": "Stock status cannot be determined from the provided content. No pages mention stock availability or unavailability keywords. Returning null as instructed when stock status cannot be determined from the text.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 5,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1962296.html",
+      "sourceTitle": "Schwalbe Schlauch - Nr. 4 | 16\"/18\" - 28/37-340/355 | Clik Valve (SCV) 40mm",
+      "evidenceText": "Five distinct Schwalbe inner tube models with Clik Valve (SCV) interface identified: Nr. 4 (16\"/18\"), Nr. 6 (20\"), Nr. 7 (20\"), Nr. 10 (24\"), and Nr. 12 (26\")",
+      "extractionRationale": "Counted unique Schwalbe tube models from source titles that explicitly list \"Clik Valve (SCV)\" interface. Each numbered model (Nr. 4, Nr. 6, Nr. 7, Nr. 10, Nr. 12) represents a distinct SKU, even when multiple sizes exist for the same wheel diameter.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -50,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "61": {
+      "nodeType": "observed",
+      "rawValue": 1856,
+      "product": "corecap",
+      "market": "global",
+      "sourceUrl": "https://www.investing.com/analysis/aluminum-outlook-summit-begins-as-lme-aluminum-price-rises-169672",
+      "sourceTitle": "Aluminum Outlook Summit Begins As LME Aluminum Price Rises | Investing.com",
+      "evidenceText": "The LME aluminum cash price saw the biggest upwards shift for the day, rising 2.0 percent to close at $1,856 per metric ton on Friday, May 31.",
+      "extractionRationale": "The LME aluminum cash spot price is directly stated as $1,856 per metric ton. This is the cash price (spot price) as of May 31, already in USD per metric ton format as requested.",
+      "collector": "api",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 3284,
+      "deltaPct": -43.48,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "fail",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via api"
+    }
+  },
+  "derived": {}
+}
