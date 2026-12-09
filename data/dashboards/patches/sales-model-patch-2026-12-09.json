@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-09",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 2,
+    "unchanged": 2,
+    "failed": 3,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 56,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve inner tube site:bike24.de"
+    },
+    {
+      "nodeId": 10,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "10": {
+      "nodeType": "observed",
+      "rawValue": 21.42,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "Main product: 21,84 € (copper, 80mm). Related product: 21,00 € (black, 60mm).",
+      "extractionRationale": "Two retail prices found for CoreCap variants on BIKE24.de: 21,84 € for the 80mm copper variant and 21,00 € for the 60mm black variant. The median of these two prices is 21,42 €.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 2,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/p1960182.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19 | 27.5/28/29 Zoll | 40-62/622-635 | Clik Valve (SCV) | BIKE24",
+      "evidenceText": "Two distinct Clik Valve product listings identified: (1) p1960182.html - Schwalbe Schlauch No. 19 27.5/28/29 Zoll Clik Valve, and (2) p1962381.html - Schwalbe Schlauch Nr. 13 26\" Clik Valve. Other sources (p1859953, p1859956, p1969983) are accessories/pump head adapters and valve cores, excluded per instructions.",
+      "extractionRationale": "Counted only unique product page URLs that represent distinct Clik Valve products (inner tubes). Excluded 3 accessory listings: 2 upgrade kits with pump head adapters (p1859953, p1859956) and 1 valve core component listing (p1969983). The 2 tube products (p1960182, p1962381) are distinct products with different sizes and specifications.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993582.html",
+      "sourceTitle": "BBB Cycling CoreCap BTI-165 Valve Core - copper | 2 Pieces",
+      "evidenceText": "Both product pages show only JavaScript loading screens without visible product content or stock status information.",
+      "extractionRationale": "Stock status cannot be determined from the extracted content. Both sources display only loading screen iframes without accessible product details or stock availability indicators. No explicit stock status keywords found in the available text.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 8,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/suchergebnis?flatAttributes.brandSeries=Schwalbe+-+Clik+Valve",
+      "sourceTitle": "Bike24 - Suche",
+      "evidenceText": "Distinct Schwalbe inner tube models identified: No. 19-EL, No. 19L-EL, No. 19, No. 17, Nr. 15L-EL, Nr. 15, Nr. 13, Nr. 12. Each represents a unique tube size or model with Clik Valve interface. Accessories and valve sets excluded.",
+      "extractionRationale": "Counted all distinct Schwalbe inner tube SKUs/models across all 5 sources that explicitly feature Clik Valve (SCV) interface. Excluded valves, conversion kits, and accessories. Each model number represents a distinct product line regardless of size variants within that line.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -20,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    }
+  },
+  "derived": {}
+}
