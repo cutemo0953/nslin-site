@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-10",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 9,
+    "collected": 2,
+    "unchanged": 2,
+    "failed": 7,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "no_relevant_result",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 36,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve accessories ecosystem pump adapter"
+    },
+    {
+      "nodeId": 37,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "no_relevant_result",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    }
+  ],
+  "nodes": {
+    "18": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.amazon.com/LEZYNE-Clik-Chuck-Valve-Cores/dp/B0FX5BGG42",
+      "sourceTitle": "",
+      "evidenceText": "1. LEZYNE ABS Pro Clik Chuck With Valve Cores 2. Wolf Tooth Components Premium Clik Pump Head Adapter 3. SKS GERMANY CLIK TEC Adapter für Schwalbe Clik Valve 4. SKS Clik Tec Pump Head for Clik Valve",
+      "extractionRationale": "Counted distinct third-party accessory products mentioned on the Amazon product page that are specifically designed for or compatible with Schwalbe Clik valve: LEZYNE pump head, Wolf Tooth pump head adapter, SKS pump adapter, and SKS pump head. Each represents a unique product.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.ebay.de/b/Ventiladapter-fur-Fahrrad-Schlauche/177829/bn_57672263",
+      "sourceTitle": "",
+      "evidenceText": "BBB valve caps CoreCap 2 pcs blau Neu • Gewerblich • BBB EUR 16,95 BBB valve caps CoreCap 2 pcs gold Neu • Gewerblich • BBB EUR 16,95",
+      "extractionRationale": "Both CoreCap listings on the eBay page are marked as \"Neu\" (New), not second-hand/Gebraucht. The only Gebraucht listing visible (\"3 Stück verschiedene Ventiladapter Fahrrad\") does not mention CoreCap. Therefore, count of second-hand CoreCap listings is 0.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "37": {
+      "nodeType": "observed",
+      "rawValue": 1,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.amazon.de/-/en/BBB-Cycling-CoreCap-Valve-Bike/dp/B0GFCXQLDS",
+      "sourceTitle": "BBB Cycling CoreCap Valve Caps Set (Pack of 2) - Innovative Replacement for Presta Valve Cores, Up to 300% More Airflow, Ideal for Tubeless, MTB, Road Bike & E-Bike BTI-165 Black : Amazon.de: Sports & Outdoors",
+      "evidenceText": "BBB Cycling CoreCap Valve Caps Set (Pack of 2) - model BTI-165 Black. Only this single product SKU is listed on the provided source page.",
+      "extractionRationale": "The Amazon product page shows only one distinct SKU (BTI-165) for the CoreCap Valve Caps Set. No additional replacement/spare parts SKUs (valve cores, seals, o-rings, or replacement kits) are listed on this page. The count is based on what is directly observable in the evidence provided.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "Product is listed with pricing (21,84 €) and available for purchase with no out-of-stock indicators or restock date mentions",
+      "extractionRationale": "The product is currently available for immediate purchase on the retailer website with no indication of stockouts or restock delays. Per the task guidelines, if product is currently available, return 0 (no restock delay).",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
