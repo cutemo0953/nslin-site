@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-12",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 1,
+    "unchanged": 2,
+    "failed": 4,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 56,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve inner tube site:bike24.de"
+    },
+    {
+      "nodeId": 56,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe inner tube Clik valve site:schwalbe.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 3,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1859949.html",
+      "sourceTitle": "",
+      "evidenceText": "Three distinct Clik valve listings identified: p1859949 (60mm), p1859948 (40mm), p1859950 (80mm). Excluded: p1962299 (tube/accessory) and p1859952 (kit with pump head).",
+      "extractionRationale": "Counted unique product page URLs for Clik valve products only. Source 4 is an inner tube (Schlauch) accessory, and Source 5 is a retrofit kit that includes a pump head (Pumpenkopf) accessory, so both were excluded per instructions. The three Clik valve 2er sets at different lengths (40mm, 60mm, 80mm) are distinct product listings.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "Content includes product title, ratings, general store info, and image references, but does not contain any explicit stock status information or availability indicators.",
+      "extractionRationale": "The provided content does not explicitly state stock availability or contain any of the target phrases indicating out-of-stock status. Stock status cannot be determined from the available text, therefore null is the appropriate value.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 8,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/suchergebnis?flatAttributes.brandSeries=Schwalbe+-+Clik+Valve",
+      "sourceTitle": "Bike24 - Suche",
+      "evidenceText": "Distinct Schwalbe tube models identified: No. 19-EL, No. 19L-EL, No. 19, No. 17, Nr. 15L-EL, Nr. 15, Nr. 13, Nr. 12 - all with Clik Valve interface across multiple sources",
+      "extractionRationale": "Counted each unique Schwalbe inner tube model/SKU that explicitly lists Clik Valve (SCV) as the valve type across all 5 sources. Excluded valve sets, conversion kits, and adapters (AV-SCV) as instructed. Each model represents a distinct tube size or model designation.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -20,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    }
+  },
+  "derived": {}
+}
