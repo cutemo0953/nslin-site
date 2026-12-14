@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 1,
+    "unchanged": 2,
+    "failed": 5,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 30,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap valve bike24.de"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 2,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1859949.html",
+      "sourceTitle": "Schwalbe Clik Valve product listings on BIKE24",
+      "evidenceText": "Found 2 distinct core product listings: (1) p1859949 - Schwalbe Clik Valve 60mm 2er Set, (2) p1859950 - Schwalbe Clik Valve 80mm 2er Set. Excluded 2 conversion kits (p1859956 DV-SCV and p1859953 SV-SCV) as they are accessories with pump head adapters, not core product listings.",
+      "extractionRationale": "Counted unique product page URLs by product ID. Sources 1 and 2 share the same product ID (p1859949) so counted as one. Source 3 has a different product ID (p1859950) so counted as a second distinct listing. Sources 4 and 5 are conversion kits with pump head adapters, explicitly excluded per task instructions to not count accessories.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1960182.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19 | 27.5/28/29 Zoll | 40-62/622-635 | Clik Valve (SCV) | BIKE24",
+      "evidenceText": "No stock status indicators found in product descriptions for either listing",
+      "extractionRationale": "Stock status information cannot be determined from the provided text. The sources contain only product descriptions and specifications without any mentions of availability, stock status, or related keywords in German or English.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1962379.html",
+      "sourceTitle": "Schwalbe Schlauch - Nr. 10 | 24\" - 40/62-507 | Clik Valve (SCV) 40mm",
+      "evidenceText": "Found 4 distinct Schwalbe inner tube models with Clik Valve (SCV): Nr. 10 (24\"), Nr. 6 (20\"), Nr. 7 (20\"), and Nr. 4 (small wheel). Source 2 is a valve set, not an inner tube, so excluded.",
+      "extractionRationale": "Counted unique inner tube model numbers from product titles: Nr. 10, Nr. 6, Nr. 7, and Nr. 4. Each represents a distinct tube size/model with Clik Valve interface. Excluded Source 2 as it lists a valve product (2er Set Tubeless-Ventil), not an inner tube.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -60,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "fail",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    }
+  },
+  "derived": {}
+}
