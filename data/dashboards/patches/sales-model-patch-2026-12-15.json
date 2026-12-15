@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-15",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 1,
+    "unchanged": 3,
+    "failed": 3,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 56,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve inner tube site:bike24.de"
+    },
+    {
+      "nodeId": 56,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe inner tube Clik valve site:schwalbe.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1960182.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19 | 27.5/28/29 Zoll | 40-62/622-635 | Clik Valve (SCV) | BIKE24",
+      "evidenceText": "Found 4 distinct Clik Valve product listings: (1) https://www.bike24.de/p1960182.html - Schwalbe Schlauch No. 19 27.5/28/29 Zoll Clik Valve, (2) https://www.bike24.de/p1962381.html - Schwalbe Schlauch Nr. 13 26\" Clik Valve, (3) https://www.bike24.de/p1962295.html - Schwalbe Schlauch Nr. 3 16\" Clik Valve, (4) https://www.bike24.de/p1962294.html - Schwalbe Schlauch No. 19L 27.5/28/29 Clik Valve. Source 2 (Lezyne CLIK Ventilkerne) is excluded as it's an accessory/replacement cores, not a complete v",
+      "extractionRationale": "Counted each unique product page URL containing Clik Valve tube products. Excluded Source 2 (valve cores) as it is an accessory component, not a distinct valve product listing per the instructions to exclude accessories like pump heads.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1960182.html",
+      "sourceTitle": "",
+      "evidenceText": "No stock status information found in any of the 5 provided sources. All sources contain only product descriptions and specifications without any mention of availability, stock status, or similar indicators.",
+      "extractionRationale": "Stock status cannot be determined from the provided text. None of the 5 sources mention \"out of stock\", \"currently unavailable\", \"nicht verfügbar\", \"ausverkauft\", or any similar stock status indicators. The sources contain only product descriptions, specifications, and general store information.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 8,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/suchergebnis?flatAttributes.brandSeries=Schwalbe+-+Clik+Valve",
+      "sourceTitle": "Bike24 - Suche",
+      "evidenceText": "Identified distinct models: No. 19-EL, No. 19L-EL, No. 19, No. 17, Nr. 15L-EL, Nr. 15, Nr. 13, Nr. 12 - all with Clik Valve (SCV) interface",
+      "extractionRationale": "Counted each unique tube model/SKU designation that explicitly uses Clik Valve interface across all 5 sources. Each distinct model number (No. 19-EL, No. 19L-EL, No. 19, No. 17, Nr. 15L-EL, Nr. 15, Nr. 13, Nr. 12) counts as 1. Excluded valves, conversion kits (Umrüstkit), and accessories (Tubeless-Ventil sets) as instructed.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -20,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "61": {
+      "nodeType": "observed",
+      "rawValue": 1856,
+      "product": "corecap",
+      "market": "global",
+      "sourceUrl": "https://www.investing.com/analysis/aluminum-outlook-summit-begins-as-lme-aluminum-price-rises-169672",
+      "sourceTitle": "Aluminum Outlook Summit Begins As LME Aluminum Price Rises | Investing.com",
+      "evidenceText": "The LME aluminum cash price saw the biggest upwards shift for the day, rising 2.0 percent to close at $1,856 per metric ton on Friday, May 31.",
+      "extractionRationale": "The LME aluminum cash spot price is explicitly stated as $1,856 per metric ton, which is already in the requested USD/metric ton format. This is the closing price for the cash position on May 31.",
+      "collector": "api",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 3284,
+      "deltaPct": -43.48,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "fail",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
