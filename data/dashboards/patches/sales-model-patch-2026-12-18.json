@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-18",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 2,
+    "unchanged": 1,
+    "failed": 3,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 3,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1960182.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19 | 27.5/28/29 Zoll | 40-62/622-635 | Clik Valve (SCV) | BIKE24",
+      "evidenceText": "Found 3 distinct Clik Valve product listings: (1) https://www.bike24.de/p1960182.html - Schwalbe Schlauch No. 19 with Clik Valve, (2) https://www.bike24.de/p1962294.html - Schwalbe Schlauch No. 19L with Clik Valve, (3) https://www.bike24.de/p1962381.html - Schwalbe Schlauch Nr. 13 with Clik Valve. Excluded: valve cores (accessory) and pump (accessory).",
+      "extractionRationale": "Counted unique product page URLs for Clik Valve products only. Excluded Source 2 (Lezyne CLIK Ventilkerne - valve cores/accessories) and Source 5 (Wolf Tooth pump - accessory/pump head). Counted three distinct tube/valve combination products with unique URLs and different specifications.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993550.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves",
+      "evidenceText": "No stock status indicators found in product listings. Content focuses on product features and descriptions without mentioning availability status.",
+      "extractionRationale": "The provided content from both product listings (60mm and 80mm variants) does not contain any explicit stock status indicators such as \"out of stock\", \"currently unavailable\", \"nicht verfügbar\", \"ausverkauft\", or similar terms. Without explicit stock status information in the text, the percentage cannot be determined.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/p1962283.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19-EL (Extra Light) | 27.5\"/28\"/29\" - 40/62-584/635 | SCV (Clik Valve) | BIKE24",
+      "evidenceText": "Found 4 distinct Schwalbe inner tube models with Clik Valve: (1) No. 19-EL (Extra Light), (2) No. 19L-EL (Extra Light), (3) No. 19, and (4) Nr. 3. Each represents a unique model/SKU for different wheel sizes (16\", 27.5\"/28\"/29\").",
+      "extractionRationale": "Counted distinct Schwalbe inner tube models using Clik Valve interface from 5 sources. Source 1: No. 19-EL, Source 2: No. 19L-EL, Source 3: pump (excluded), Source 4: No. 19, Source 5: Nr. 3. Each model is unique and counts as 1 distinct tube model/SKU.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": 10,
+      "deltaPct": -60,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "fail",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    }
+  },
+  "derived": {}
+}
