@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-19",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 9,
+    "collected": 1,
+    "unchanged": 3,
+    "failed": 7,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "no_relevant_result",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    }
+  ],
+  "nodes": {
+    "18": {
+      "nodeType": "observed",
+      "rawValue": 2,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/radfahren/zubehoer/fahrradpumpen/zubehoer",
+      "sourceTitle": "Ersatzteile Luftpumpen online kaufen | BIKE24",
+      "evidenceText": "Wolf Tooth Pumpenkopfadapter - Aluminium | Schrader (AV) auf Clik Valve (SCV) and Wolf Tooth Umrüstkit - für EnCase Pumpe | Presta (SV) auf Clik Valve (SCV) are the two distinct products specifically designed for Clik Valve compatibility listed on the page.",
+      "extractionRationale": "Counted only products explicitly mentioning \"Clik Valve (SCV)\" in their product names. Two distinct products were identified: one pump head adapter and one conversion kit, both from Wolf Tooth and both specifically designed for Clik Valve compatibility.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.ebay.de/b/Ventiladapter-fur-Fahrrad-Schlauche/177829/bn_57672263",
+      "sourceTitle": "",
+      "evidenceText": "BBB valve caps CoreCap 2 pcs blau Neu and BBB valve caps CoreCap 2 pcs gold Neu - both marked as \"Neu\" (new condition), not second-hand",
+      "extractionRationale": "The eBay.de category page shows two CoreCap product listings, but both are explicitly marked as \"Neu\" (New), not \"Gebraucht\" (Used/Second-hand). Therefore, zero second-hand listings mentioning CoreCap were found on this page.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "36": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/en/navigation/01905313451873a288363d0fd01efb7f",
+      "sourceTitle": "",
+      "evidenceText": "The sources discuss accessories like pump head adapters and conversion kits but do not provide evidence of product page attachment rates showing \"frequently bought together\" or \"related products\" sections across multiple listings.",
+      "extractionRationale": "The available evidence describes Clik valve accessories and compatibility information but contains no data about the fraction of Clik valve product pages displaying accessories in \"frequently bought together\" or \"related products\" sections. This specific metric cannot be extracted from informational/press content.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993550.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 60mm | 2 Pieces | BIKE24",
+      "evidenceText": "Product pages show product descriptions and pricing but contain no stock status, availability dates, or restock timeline information",
+      "extractionRationale": "The provided sources are product listing pages that describe the CoreCap product features and pricing. Neither source contains any information about stock status, restock dates, or B2B turnaround times. Without evidence of current availability or back-in-stock dates, the value cannot be determined.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
