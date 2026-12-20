@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-20",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 22,
+    "collected": 3,
+    "unchanged": 7,
+    "failed": 16,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "no_relevant_result",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    },
+    {
+      "nodeId": 25,
+      "code": "no_relevant_result",
+      "query": "tubeless valve bicycle Google Ads CPC average cost per click 2026"
+    },
+    {
+      "nodeId": 26,
+      "code": "no_relevant_result",
+      "query": "Clik valve e-bike 2026 2027 specification electric bicycle"
+    },
+    {
+      "nodeId": 49,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:99spokes.com"
+    },
+    {
+      "nodeId": 50,
+      "code": "overwrite_blocked",
+      "query": "site:schwalbe.com Clik valve installation guide technical manual"
+    },
+    {
+      "nodeId": 53,
+      "code": "overwrite_blocked",
+      "query": "Clik valve 3D model CAD download GrabCAD Thingiverse"
+    },
+    {
+      "nodeId": 11,
+      "code": "no_relevant_result",
+      "query": "\"CoreCap\" vs \"Clik valve\" Google Trends bicycle 2026"
+    },
+    {
+      "nodeId": 59,
+      "code": "no_relevant_result",
+      "query": "tubeless valve bicycle Icecat product catalog"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "18": {
+      "nodeType": "observed",
+      "rawValue": 2,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/radfahren/zubehoer/fahrradpumpen/zubehoer",
+      "sourceTitle": "Ersatzteile Luftpumpen online kaufen | BIKE24",
+      "evidenceText": "Wolf Tooth Pumpenkopfadapter - Aluminium | Schrader (AV) auf Clik Valve (SCV); Wolf Tooth Umrüstkit - für EnCase Pumpe | Presta (SV) auf Clik Valve (SCV)",
+      "extractionRationale": "Two distinct products are explicitly listed with Clik Valve (SCV) compatibility: a Wolf Tooth pump head adapter and a Wolf Tooth conversion kit. Both are third-party accessories designed for the Clik valve system.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.ebay.de/b/Ventiladapter-fur-Fahrrad-Schlauche/177829/bn_57672263",
+      "sourceTitle": "",
+      "evidenceText": "BBB valve caps CoreCap 2 pcs blau Neu • Gewerblich • BBB EUR 16,95; BBB valve caps CoreCap 2 pcs gold Neu • Gewerblich • BBB EUR 16,95",
+      "extractionRationale": "The eBay.de page shows two CoreCap listings, both marked as \"Neu\" (new condition). No CoreCap listings are marked as \"Gebraucht\" (used/second-hand). Therefore, the count of distinct second-hand CoreCap listings is 0.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 3,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1960182.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19 | 27.5/28/29 Zoll | 40-62/622-635 | Clik Valve (SCV) | BIKE24",
+      "evidenceText": "Three distinct Clik valve product listings identified: (1) Schwalbe Schlauch No. 19 (p1960182), (2) Schwalbe Schlauch No. 19L (p1962294), (3) Schwalbe Schlauch Nr. 13 (p1962381). Sources 2 and 5 are accessories (valve cores and pump), not Clik valve products.",
+      "extractionRationale": "Counted unique product page URLs for Clik valve products only. Excluded Source 2 (Lezyne valve cores - accessories) and Source 5 (Wolf Tooth pump - accessory/pump head). Three inner tube products with integrated Clik valves remain from distinct URLs.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/p1969983.html",
+      "sourceTitle": "",
+      "evidenceText": "None of the 5 product listings (bike24.de sources) contain explicit stock status indicators. All listings show product descriptions without mentioning 'out of stock', 'nicht verfügbar', 'ausverkauft', or similar terms.",
+      "extractionRationale": "Stock status cannot be determined from the provided text content. No explicit availability or out-of-stock indicators were found in any of the 5 product listings, so a percentage cannot be calculated.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "36": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/en/clik-valve",
+      "sourceTitle": "",
+      "evidenceText": "The pump head adapter can be integrated into the pump head of current pumps (by clamping or screwing in), even with hand pumps.",
+      "extractionRationale": "Evidence mentions related accessories (pump adapters, tubes) exist but does not provide information about whether these are displayed as 'frequently bought together' or 'related products' sections on Clik valve product pages. Only 1 product page source provided, insufficient to establish a ratio/attach rate across multiple product listings.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "49": {
+      "nodeType": "observed",
+      "rawValue": 1,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://99spokes.com/en-DE/bikes/bergamont/2025/grandurance-10",
+      "sourceTitle": "",
+      "evidenceText": "Front: Schwalbe G-One R, Perfomance, RaceGuard, TLR, Addix, 45-622 Tube: Schwalbe SCV17, Clik valve, Rear: Schwalbe G-One R, Perfomance, RaceGuard, TLR, Addix, 45-622 Tube: Schwalbe SCV17, Clik valve",
+      "extractionRationale": "Only the Bergamont Grandurance 10 model (appearing across multiple sources in 2025 and 2026 versions) explicitly lists \"Clik valve\" in its tire tube specifications. Other models mentioned (Canyon Grizl CF 7, Trek Checkpoint SL 5 AXS Gen 3, Liv Devote Advanced 2, Specialized Diverge 4 Sport Carbon) do not show Clik valve specifications. Count is 1 unique bicycle model line.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "50": {
+      "nodeType": "observed",
+      "rawValue": 5,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/nl/clik-valve-ventiel",
+      "sourceTitle": "Schwalbe Clik Valve Pages Count",
+      "evidenceText": "Five distinct URLs identified: (1) https://www.schwalbe.com/nl/clik-valve-ventiel (Dutch), (2) https://www.schwalbe.com/en/navigation/01905313451873a288363d0fd01efb7f (English), (3) https://www.schwalbe.com/it/clik-valve-valvola (Italian), (4) https://www.schwalbe.com/fr/navigation/01905313451873a288363d0fd01efb7f (French), (5) https://www.schwalbe.com/SCHWALBE-CLIK-VALVE-TUBELESS-VENTIL-3530 (Product page)",
+      "extractionRationale": "Counted each unique page URL containing Clik Valve technical documentation, installation guides, or FAQ pages. All 5 URLs are distinct and each contains Clik Valve information including FAQs, conversion instructions, and product details.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "53": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.thingiverse.com/thing:7022942/files",
+      "sourceTitle": "Converter Schwalbe Clik Valve SV -> AV (Schrader) by wachsihh",
+      "evidenceText": "Source 1: \"Schrader_SCV_Adapter.stl\" (1 file). Source 2: \"Files 3\" section indicates 3 downloadable CAD files for the CLIK Valve Cap with Core Removal Tool model.",
+      "extractionRationale": "Counted 1 distinct STL file from Thingiverse source (Schrader_SCV_Adapter.stl) plus 3 files from Printables source (indicated by \"Files 3\" in the model details section), totaling 4 distinct 3D model/CAD file downloads available for Clik valve or Clik-compatible parts.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/p1962283.html",
+      "sourceTitle": "Schwalbe Schlauch - No. 19-EL, No. 19L-EL, No. 19, Nr. 3 with Clik Valve",
+      "evidenceText": "Source 1: Schwalbe Schlauch - No. 19-EL (Extra Light) | 27.5\"/28\"/29\" - 40/62-584/635 | SCV (Clik Valve). Source 2: Schwalbe Schlauch - No. 19L-EL (Extra Light) | 27.5\"/28\"/29\" with Clik Valve. Source 4: Schwalbe Schlauch - No. 19 | 27.5/28/29 Zoll | Clik Valve (SCV). Source 5: Schwalbe Schlauch - Nr. 3 | 16\" - 47/62-305 | Clik Valve (SCV)",
+      "extractionRationale": "Four distinct Schwalbe inner tube models with Clik Valve were identified: (1) No. 19-EL for 27.5/28/29 inch wheels, (2) No. 19L-EL for 27.5/28/29 inch wheels (longer valve variant), (3) No. 19 standard for 27.5/28/29 inch wheels, and (4) Nr. 3 for 16 inch wheels. Source 3 (SKS pump) was excluded as it is an accessory, not an inner tube.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -60,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "fail",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993550.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 60mm | 2 Pieces | BIKE24",
+      "evidenceText": "No stock status, availability dates, or restock information found in either source. Sources contain only product descriptions, features, pricing, and manufacturer details.",
+      "extractionRationale": "The provided evidence does not contain any information about current stock status, \"back in stock\" dates, or B2B restock turnaround time. Without dates or stock availability indicators, the restock turnaround time cannot be determined.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
