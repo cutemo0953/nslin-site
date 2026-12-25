@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-25",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 9,
+    "collected": 1,
+    "unchanged": 5,
+    "failed": 7,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 37,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "overwrite_blocked",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    }
+  ],
+  "nodes": {
+    "18": {
+      "nodeType": "observed",
+      "rawValue": 2,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/radfahren/zubehoer/fahrradpumpen/zubehoer",
+      "sourceTitle": "Ersatzteile Luftpumpen online kaufen | BIKE24",
+      "evidenceText": "Wolf Tooth Pumpenkopfadapter - Aluminium | Schrader (AV) auf Clik Valve (SCV); Wolf Tooth Umrüstkit - für EnCase Pumpe | Presta (SV) auf Clik Valve (SCV)",
+      "extractionRationale": "Two distinct products explicitly mention compatibility with Clik Valve (SCV): a Wolf Tooth pump head adapter converting Schrader to Clik Valve, and a Wolf Tooth conversion kit for EnCase pumps converting Presta to Clik Valve. Other listed products are not specifically designed for Clik valve.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "auto-collected via tavily"
+    },
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.ebay.de/b/Ventiladapter-fur-Fahrrad-Schlauche/177829/bn_57672263",
+      "sourceTitle": "",
+      "evidenceText": "BBB valve caps CoreCap 2 pcs blau Neu and BBB valve caps CoreCap 2 pcs gold Neu - both marked as \"Neu\" (new). The only used item \"3 Stück verschiedene Ventiladapter Fahrrad Gebraucht\" does not mention CoreCap specifically.",
+      "extractionRationale": "Reviewed all listings on the eBay page. The two CoreCap listings are explicitly marked as \"Neu\" (new condition), not second-hand. The only used/second-hand listing (\"Gebraucht\") found does not mention CoreCap. Therefore, count is 0 distinct second-hand CoreCap listings.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "36": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/en/clik-valve",
+      "sourceTitle": "",
+      "evidenceText": "The sources discuss related accessories (pump head adapters, tubes, dust caps) but do not provide information about \"frequently bought together\" or \"related products\" sections on product pages.",
+      "extractionRationale": "The evidence describes Clik valve accessories and compatibility but does not contain data about accessory attach rates, product page cross-sell features, or the fraction of listings that display related products sections. No specific metric or percentage can be extracted from the provided sources.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "37": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bbbcycling.com.au/valve-caps-corecap-2pcs-pr-black",
+      "sourceTitle": "CoreCap Valve Caps Black - BBB Cycling Australia",
+      "evidenceText": "The source page shows only 1 product SKU (BTI-165) for CoreCap Valve Caps themselves. No separate replacement/spare parts (valve cores, seals, o-rings, replacement kits) with distinct SKUs are listed or mentioned.",
+      "extractionRationale": "The provided source does not contain information about distinct replacement or spare part SKUs for the CoreCap valve system. Only the main product (BTI-165) is documented. To accurately count replacement/spare parts, sources listing the spare parts catalog or product variants would be needed.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "45": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.dtswiss.com/en/wheels/wheels-mtb/hybrid-mtb-light-support/hxc-1501-spline-one-ls",
+      "sourceTitle": "HXC 1501 SPLINE® ONE LS | DT Swiss",
+      "evidenceText": "All DT Swiss wheelsets are tubeless compatible and come tubeless ready, equipped with tubeless tape and valves. The current DT Swiss wheels are tubeless-ready and come with mounted tubeless rim tape and corresponding valves.",
+      "extractionRationale": "The evidence discusses DT Swiss wheelsets being tubeless ready with valves, but does not explicitly state that Clik valve has been adopted as standard. No information is provided about the other five major brands (Mavic, Hunt, Zipp, ENVE, Roval) or their 2026/2027 product lines. Without evidence of adoption by any major brand, the percentage of brands that have converted is 0%.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 0,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "Product listing page shows CoreCap AL Valve product description and features, but contains no stock status, back in stock dates, or restock timing information.",
+      "extractionRationale": "The evidence provided contains only product description, features, pricing, and manufacturer details. No information about stock availability, back in stock dates, or B2B restock turnaround times is present in the content.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
