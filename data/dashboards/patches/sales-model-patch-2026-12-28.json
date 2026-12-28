@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-28",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 9,
+    "collected": 0,
+    "unchanged": 4,
+    "failed": 8,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 18,
+      "code": "no_relevant_result",
+      "query": "\"Wolf Tooth\" OR \"Lezyne\" OR \"SKS\" OR \"Topeak\" Clik valve accessory"
+    },
+    {
+      "nodeId": 20,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "overwrite_blocked",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    }
+  ],
+  "nodes": {
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 5,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.ebay.de/b/SKS-Standpumpe-fur-Fahrrader/22691/bn_1692645",
+      "sourceTitle": "25+ SKS Standpumpe für Fahrräder zum Verkauf | Aktualisiert im Dec 2026",
+      "evidenceText": "5 distinct URLs found mentioning Clik Valve: (1) eBay SKS pumps category, (2) eBay valve adapters category, (3) bikemarkt.mtb-news.de Schwalbe Clik Valve products, (4) eBay Schwalbe shop with CLIK VALVE tubes, (5) eBay Potsdam local marketplace with Schwalbe CLIK VALVE conversion kits",
+      "extractionRationale": "Counted each unique URL provided in the evidence as a distinct second-hand listing marketplace page that mentions the Clik Valve product. All 5 sources are distinct URLs containing references to Clik Valve in second-hand/marketplace contexts.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "36": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/en/clik-valve",
+      "sourceTitle": "",
+      "evidenceText": "The evidence discusses compatible accessories (pump head adapters, pumps, tubes) but does not explicitly show whether product pages display \"frequently bought together\" or \"related products\" sections.",
+      "extractionRationale": "The provided sources mention related accessories and their compatibility with Clik Valve, but do not contain explicit data about the percentage of product listings that display accessory recommendation sections. Without visibility into actual product page layouts or attachment data across multiple listings, the attach rate cannot be determined from the available evidence.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "45": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://dtswiss.com/en/components/rims-mtb/all-mountain/m-462",
+      "sourceTitle": "M 462 | DT Swiss",
+      "evidenceText": "Valve hole: Presta (M 462 specifications). DT Swiss wheelsets come \"equipped with tubeless tape and valves\" - generic tubeless setup with no mention of Clik adoption.",
+      "extractionRationale": "DT Swiss product specifications explicitly state Presta valve compatibility, not Clik. No evidence of Clik adoption found across any of the major brands (DT Swiss, Mavic, Hunt, Zipp, ENVE, Roval) in the provided sources. Therefore, 0% of major brands have converted to Clik as standard.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 0,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "The product is listed as available for purchase at 21,84 € with \"Add to wishlist\" and \"E-Mail Support\" options visible, indicating current availability with no restocking delays mentioned.",
+      "extractionRationale": "The product page shows the CoreCap is currently available for purchase on BIKE24 (German retailer). There are no dates indicating \"back in stock,\" no out-of-stock status, and no restocking timeline mentioned. Per the task instructions, if the product is currently available, the restock turnaround time should be 0 days (no restock delay).",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
