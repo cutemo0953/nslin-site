@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-30",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 6,
+    "collected": 1,
+    "unchanged": 2,
+    "failed": 4,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap tubeless valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "overwrite_blocked",
+      "query": "Schwalbe Clik valve site:bike24.de"
+    },
+    {
+      "nodeId": 27,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve site:wiggle.com OR site:chainreactioncycles.com"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap tubeless valve price EUR buy"
+    },
+    {
+      "nodeId": 10,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve price EUR buy"
+    },
+    {
+      "nodeId": 61,
+      "code": "no_relevant_result",
+      "query": "LME aluminum price USD per ton today"
+    },
+    {
+      "nodeId": 62,
+      "code": "no_relevant_result",
+      "query": "US Midwest aluminum premium USD per pound today 2026"
+    }
+  ],
+  "nodes": {
+    "27": {
+      "nodeType": "observed",
+      "rawValue": 1,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/radfahren/teile/fahrradreifen/f.radgroesse.24-zoll",
+      "sourceTitle": "",
+      "evidenceText": "Produktbild von BBB Cycling CoreCap BTI-165 Ventilkern - blau | 2 Stück. BBB CoreCap BTI-165 Ventilkern - blau | 2 Stück 16,95 € UVP 13,99 €",
+      "extractionRationale": "Only one distinct CoreCap product listing is clearly visible in the provided content: BBB Cycling CoreCap BTI-165 Ventilkern - blau | 2 Stück. The other products listed (Schwalbe tires) are not CoreCap products. The content appears truncated, but based on what is identifiable, only 1 CoreCap listing is confirmed.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "30": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "BBB Cycling CoreCap AL Valve BTI-166 Tubeless Valves - copper | 80mm| 2 Pieces | BIKE24",
+      "evidenceText": "The provided content excerpt does not contain stock status information such as 'out of stock', 'currently unavailable', 'nicht verfügbar', 'ausverkauft', or similar terms.",
+      "extractionRationale": "Stock status cannot be determined from the provided evidence as no relevant stock availability indicators are present in the text excerpt.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "high",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "56": {
+      "nodeType": "observed",
+      "rawValue": 4,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://bike24.de/p1962283.html",
+      "sourceTitle": "Schwalbe inner tubes with Clik Valve - Multiple sources",
+      "evidenceText": "Source 1: No. 19-EL (Extra Light) with SCV (Clik Valve); Source 2: No. 19L-EL (Extra Light) with Clik Valve; Source 4: No. 19 with Clik Valve (SCV); Source 5: Nr. 3 with Clik Valve (SCV). Source 3 is a pump, not counted.",
+      "extractionRationale": "Counted each distinct Schwalbe inner tube model/SKU using Clik Valve interface from the evidence. Excluded Source 3 (SKS pump) as it is an accessory/pump, not an inner tube. The four distinct models are: No. 19-EL, No. 19L-EL, No. 19, and Nr. 3.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 10,
+      "deltaPct": -60,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "fail",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "auto-collected via tavily"
+    }
+  },
+  "derived": {}
+}
