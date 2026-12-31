@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-31",
+  "methodVersion": "1.0.0",
+  "extractorVersion": "1.0.0",
+  "queryRegistryHash": "sha256:858c49c36c11",
+  "stats": {
+    "eligible": 9,
+    "collected": 0,
+    "unchanged": 5,
+    "failed": 7,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "nodeId": 17,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2026 2027 bicycle bike spec pre-installed OEM"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "CoreCap valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 20,
+      "code": "overwrite_blocked",
+      "query": "Clik valve site:ebay.de OR site:bikemarkt.mtb-news.de"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "BBB CoreCap replacement valve core spare part buy"
+    },
+    {
+      "nodeId": 37,
+      "code": "no_relevant_result",
+      "query": "Schwalbe Clik valve replacement spare part buy"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "CoreCap valve used bike specification listing"
+    },
+    {
+      "nodeId": 38,
+      "code": "no_relevant_result",
+      "query": "Clik valve used bike specification listing"
+    },
+    {
+      "nodeId": 41,
+      "code": "no_relevant_result",
+      "query": "Clik valve 2027 model year wheelset bicycle specification"
+    },
+    {
+      "nodeId": 45,
+      "code": "overwrite_blocked",
+      "query": "DT Swiss Mavic Hunt wheelset 2026 2027 valve specification Clik tubeless"
+    },
+    {
+      "nodeId": 57,
+      "code": "overwrite_blocked",
+      "query": "BBB CoreCap \"back in stock\" OR \"wieder verfugbar\" OR \"lieferbar\" bike24"
+    }
+  ],
+  "nodes": {
+    "18": {
+      "nodeType": "observed",
+      "rawValue": 2,
+      "product": "clik",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.de/radfahren/zubehoer/fahrradpumpen/zubehoer",
+      "sourceTitle": "Ersatzteile Luftpumpen online kaufen | BIKE24",
+      "evidenceText": "Wolf Tooth Pumpenkopfadapter - Aluminium | Schrader (AV) auf Clik Valve (SCV); Wolf Tooth Umrüstkit - für EnCase Pumpe | Presta (SV) auf Clik Valve (SCV)",
+      "extractionRationale": "Two distinct third-party products are explicitly listed as compatible with Clik Valve (SCV): a pump head adapter from Wolf Tooth and a conversion kit from Wolf Tooth. Both are specifically designed for Schwalbe Clik valve compatibility.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "20": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.ebay.de/b/Ventiladapter-fur-Fahrrad-Schlauche/177829/bn_57672263",
+      "sourceTitle": "",
+      "evidenceText": "BBB valve caps CoreCap 2 pcs blau Neu • Gewerblich • BBB EUR 16,95 BBB valve caps CoreCap 2 pcs gold Neu • Gewerblich • BBB EUR 16,95",
+      "extractionRationale": "The eBay.de page shows 2 CoreCap listings, but both are marked as \"Neu\" (New), not second-hand. No CoreCap listings marked as \"Gebraucht\" (second-hand) were found in the evidence provided.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "36": {
+      "nodeType": "observed",
+      "rawValue": null,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://www.schwalbe.com/en/clik-valve",
+      "sourceTitle": "",
+      "evidenceText": "The evidence discusses accessories like pump head adapters (item 3526) and tubes but does not show actual product page sections displaying \"frequently bought together\" or \"related products\" listings.",
+      "extractionRationale": "The provided sources mention that accessories exist (pump head adapters, pumps, tubes) but do not contain data about what fraction of Clik valve product pages display these as \"frequently bought together\" or \"related products\" sections. The sources are either product information pages or press releases, not comprehensive e-commerce analytics showing attachment rates across multiple listings.",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": false,
+      "proposedChangeReason": "no change detected"
+    },
+    "45": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "clik",
+      "market": "global",
+      "sourceUrl": "https://dtswiss.com/en/components/rims-mtb/all-mountain/m-462",
+      "sourceTitle": "M 462 | DT Swiss",
+      "evidenceText": "Valve hole Presta (DT Swiss M 462 specification). DT Swiss HXC 1501 described as \"tubeless ready\" with \"corresponding valves\" but no mention of Clik valve adoption in product specifications.",
+      "extractionRationale": "DT Swiss product specifications explicitly show Presta valve compatibility, not Clik valves. The available evidence from DT Swiss (one of the six major brands queried) shows 0% adoption of Clik as standard. No evidence of Clik adoption found in the provided sources from any of the six major brands (DT Swiss, Mavic, Hunt, Zipp, ENVE, Roval).",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "medium",
+      "previousValue": 0,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    },
+    "57": {
+      "nodeType": "observed",
+      "rawValue": 0,
+      "product": "corecap",
+      "market": "DE",
+      "sourceUrl": "https://www.bike24.com/p2993551.html",
+      "sourceTitle": "",
+      "evidenceText": "Product listed with price 21,84 € and no out-of-stock or back-in-stock messaging visible",
+      "extractionRationale": "The product appears to be currently available for purchase on the BIKE24 store with active pricing displayed. No stock status warnings, back-order dates, or restocking delays are mentioned in the content, suggesting 0 days restock delay (product in stock).",
+      "collector": "tavily",
+      "model": "claude-haiku-4-5-20251001",
+      "confidence": "low",
+      "previousValue": null,
+      "deltaPct": null,
+      "validatorResults": {
+        "range": "pass",
+        "evidence": "pass",
+        "delta": "pass",
+        "crossNode": "pass"
+      },
+      "requiresReview": true,
+      "proposedChangeReason": "no change detected"
+    }
+  },
+  "derived": {}
+}
